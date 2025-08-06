@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+<head>
+    <title>Blog - MiniSite</title>
+    <!--<link rel="stylesheet" href="style.css">-->
+    <link rel="stylesheet" href="style1.css">
+    <!--<link rel="stylesheet" href="style2.css">-->
+</head>
+<body>
+    <header>
+        <h1 class="Titulo-principal">Olá Meu Nome é Guilherme</h1>
+        <nav>
+            <ul class="main-nav">
+                <li><a href="#">Início</a></li>
+                <li><a href="#sobre mim">Sobre Mim</a></li>
+                <li><a href="#habilidade">Habilidades</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="sobre mim" class="intro section">
+            <h2>Sobre Mim</h2>
+            <img src="../Blog/imagem/fundo1.jpg" alt="Foto de Guilherme" width="200" class="foto-perfil">
+            <p>Este é o meu mini site pessoal. Aqui você encontrará um pouco sobre mim  e meus interesses</p>
+            <hr>
+            <p>Estou aprendendo <strong>HTML</strong> e <em>CSS</em> e estou animado para criar meus projetos</p>
+            <p class="paragrafo-destaque">Este parágrafo é um destaque especial para mostrar novas funcionalidades</p>
+            <div style="clear: both"></div> </section>
+
+        <section class="links-e-listas">
+            <h2>Links Interessantes</h2>
+            <p>Visite me <a href="https://github.com/Guilhermo0" target="_blank">Github</a></p>
+            <p>Acompanhe meu progresso no <a href="" target="_blank">LinkedIn</a></p>
+            <hr>
+
+            <h2>Filmes/Séries Favoritos</h2>
+            <ul>
+                <li>Batman</li>
+                <li>Breaking bad</li>
+                <li>Avatar: A lenda de Aang</li>
+                <li>Irmão do Jorel</li>
+            </ul>
+
+            <h2>Meus Hobbies</h2>
+            <ul>
+                <li>Malandragem</li>
+                <li>Grau de Moto</li>
+                <li>Jogar video game</li>
+                <li>Programar</li>
+            </ul>
+            <hr>
+
+        </section>
+        
+        <section id="habilidade">
+            <h2>Minhas Habilidades</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Área</th>
+                        <th>Nível</th>
+                        <th>Interesse</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>HTML</td>
+                        <td>Básico/Intermediário</td>
+                        <td>Alto</td>
+                    </tr>
+                    <tr>
+                        <td>CSS</td>
+                        <td>Iniciante</td>
+                        <td>Alto</td>
+                    </tr>
+                    <tr>
+                        <td>Banco de dados</td>
+                        <td>Iniciante</td>
+                        <td>Alto</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="interesses">
+            <h2>Meus Interesses</h2>
+            <div class="interesses-container">
+                <div class="interesse-item">
+                    <h3>Tecnologia e Programação</h3>
+                    <p>Adoro aprender sobre novas linguagens de programação, frameworks e o futuro da tecnologia</p>
+                </div>
+                <div class="interesse-item destaque-interesse">
+                    <h3>Musica e Artes</h3>
+                    <p>Gosto de ouvir musicas de diversos generos musicais, além de apreciar outras formas de artes</p>
+                </div>
+                <div class="interesse-item">
+                    <h3>Viagens e Cultura</h3>
+                    <p>Explorar novos lugares, conhecer diferentes culturas e provar comidas típicas é uma paixão</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato">
+            <h2>Entre em contato</h2>
+            <form action="#" method="post" class="contact-form">
+                <div class="form-group">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="assunto">Assunto</label>
+                    <select name="assunto" id="assunto">
+                        <option value="">Selecione um assunto</option>
+                        <option value="duvida">Dúvida</option>
+                        <option value="sugestão">Sugestão</option>
+                        <option value="oportunidade">Oportunidade de Trabalho</option>
+                        <option value="outro">Outro</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea name="mensagem" id="mensagem" rows="6" placeholder="Digite a sua mensagem aqui..."></textarea>
+                </div>
+
+                <button type="submit" onclick="mostrarAlert()">Enviar Mensagem</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>$copy; 2025 Guilherme. Todos os direitos reservados.</p>
+        <p>Desenvolvido com estilo 💀😎</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
